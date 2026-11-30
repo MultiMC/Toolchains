@@ -11,6 +11,7 @@ built from upstream sources and pinned inputs.
 | Directory | Image for | Kind | Made from |
 |-----------|-----------|------|-----------|
 | [`linux-x64/`](linux-x64/README.md) | lin64 | preserved | the deth001 snapshot image, unchanged (Ubuntu 14.04, glibc 2.19, g++-5, Qt 5.6.3 from a PPA); can't be rebuilt from its recipe |
+| [`linux-x64-qt6/`](linux-x64-qt6/README.md) | lin64-qt6 | primary | Debian 13 pinned by digest, with its Qt 6.8.2, g++ 14.2 and CMake 3.31; Temurin JDK 8 from Adoptium's release, checksum pinned |
 | [`linux-x32/`](linux-x32/README.md) | lin32 | preserved, one primary input | the deth001 snapshot image (i386) + CMake 3.10.0 built from cmake.org's source |
 | [`windows-win32/`](windows-win32/README.md) | win32 | preserved toolchain on a primary base | Arch pinned by digest + Arch Linux Archive snapshot; GE-Proton10-15 copied as-is from the prototype; the Win7 VM's `Tools/` (Qt 5.6.3, MinGW 4.9.2, CMake 3.20.1, MSVC dumpbin/link, OpenSSL 1.0, JDK 8u112), hash-verified against the VM disk |
 | [`windows-win32-qt5.15/`](windows-win32-qt5.15/README.md) | win32-5.15.2 | preserved toolchain on the win32 image | `windows-win32` (published 2026-10-30) + the Win7 VM's `QtX` (Qt 5.15.2 mingw81_32, MinGW 8.1.0, OpenSSL 1.1.1j, the VC++ 2010 runtime from Qt's `vcredist_x86.exe`), hash-verified against the VM disk |
