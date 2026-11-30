@@ -6,3 +6,5 @@
 #   docker build -t multimc/toolchains/linux-x64:dev .
 FROM ghcr.io/multimc/toolchains/linux-x64:latest
 LABEL org.opencontainers.image.title="MultiMC lin64 toolchain"
+# Links the package to its repository when it is first published on ghcr.io
+LABEL org.opencontainers.image.source="https://github.com/MultiMC/Toolchains"

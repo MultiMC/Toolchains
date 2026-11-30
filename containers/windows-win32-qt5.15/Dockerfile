@@ -37,3 +37,5 @@ RUN cd /tmp/vcredist \
 RUN chmod -R a+rX /opt/win32/Tools/QtX
 
 LABEL org.opencontainers.image.title="MultiMC win32-5.15.2 toolchain (GE-Proton10-15, Qt 5.15.2, MinGW 8.1.0)"
+# Links the package to its repository when it is first published on ghcr.io
+LABEL org.opencontainers.image.source="https://github.com/MultiMC/Toolchains"

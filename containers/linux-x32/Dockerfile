@@ -17,3 +17,5 @@ RUN mkdir -p /tmp/b && cd /tmp/b && tar -xzf /tmp/cmake-3.10.0.tar.gz && cd cmak
     && cd / && rm -rf /tmp/b /tmp/cmake-3.10.0.tar.gz \
     && cmake --version
 LABEL org.opencontainers.image.title="MultiMC lin32 toolchain"
+# Links the package to its repository when it is first published on ghcr.io
+LABEL org.opencontainers.image.source="https://github.com/MultiMC/Toolchains"

@@ -47,3 +47,5 @@ COPY github_known_hosts /etc/ssh/ssh_known_hosts
 # refuses that ("dubious ownership"). The container only ever sees its own build checkout.
 RUN git config --system --add safe.directory '*'
 LABEL org.opencontainers.image.title="MultiMC translation tools (Qt 5.15.2 linguist)"
+# Links the package to its repository when it is first published on ghcr.io
+LABEL org.opencontainers.image.source="https://github.com/MultiMC/Toolchains"

@@ -17,3 +17,5 @@ RUN tar -xzf /tmp/hugo.tar.gz -C /usr/local/bin hugo && rm /tmp/hugo.tar.gz
 
 RUN hugo version
 LABEL org.opencontainers.image.title="MultiMC website tools (Hugo)"
+# Links the package to its repository when it is first published on ghcr.io
+LABEL org.opencontainers.image.source="https://github.com/MultiMC/Toolchains"

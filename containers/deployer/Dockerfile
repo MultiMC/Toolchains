@@ -27,3 +27,5 @@ RUN python3 -m zipfile -e /tmp/rclone.zip /tmp/rclone \
 
 RUN rclone version
 LABEL org.opencontainers.image.title="MultiMC deploy tools (rclone)"
+# Links the package to its repository when it is first published on ghcr.io
+LABEL org.opencontainers.image.source="https://github.com/MultiMC/Toolchains"

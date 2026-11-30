@@ -40,6 +40,12 @@ its row for the table below and the commands for the build server. It refuses an
 directory has uncommitted changes, a tag that is published already (published tags never
 move) and `macos-osx64`. It needs `docker login ghcr.io` with a token that may write packages.
 
+A package published for the first time starts out private on GitHub, and the build server
+pulls without logging in. Once, in the package's settings on GitHub: change its visibility to
+public. The images' `org.opencontainers.image.source` label links the package to this
+repository by itself; for an image built before it had the label (`linux-x64-qt6:2026-11-30`
+and everything older), connect the repository there too.
+
 The images in use (`ghcr.io/multimc/toolchains/<name>:<tag>`):
 
 | Name | Tag | Name in hopper | Digest |

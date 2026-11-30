@@ -60,3 +60,5 @@ RUN cd /tmp && echo "ea43d46ede95b51e44a12c66711706cddc762e0a766c54bccea18954e90
 ENV JDK='T:\jdk8'
 
 LABEL org.opencontainers.image.title="MultiMC win32 toolchain (GE-Proton10-15)"
+# Links the package to its repository when it is first published on ghcr.io
+LABEL org.opencontainers.image.source="https://github.com/MultiMC/Toolchains"

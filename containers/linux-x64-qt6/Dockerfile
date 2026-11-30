@@ -27,3 +27,5 @@ ENV PATH=/opt/jdk8/bin:$PATH JAVA_HOME=/opt/jdk8
 
 RUN g++ --version && cmake --version && qmake6 -query QT_VERSION && javac -version
 LABEL org.opencontainers.image.title="MultiMC lin64-qt6 toolchain"
+# Links the package to its repository when it is first published on ghcr.io
+LABEL org.opencontainers.image.source="https://github.com/MultiMC/Toolchains"
