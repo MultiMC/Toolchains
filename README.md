@@ -46,7 +46,7 @@ The images in use (`ghcr.io/multimc/toolchains/<name>:<tag>`):
 |------|-----|----------------|--------|
 | `linux-x64` | `2026-10-30` | `multimc/toolchains/linux-x64:dev` (`IMAGE_LIN64`) | `sha256:7edb202c67b44e33b455fd89ac61d233bde534c5f127c10e6459a2c6c8548d35` |
 | `linux-x32` | `2026-10-30` | `multimc/toolchains/linux-x32:dev` (`IMAGE_LIN32`) | `sha256:ff4d98ca766647663bf570f2e73e25f1cc3272dcddb730d7181925bc3bf16002` |
-| `linux-x64-qt6` | (not published yet) | `multimc/toolchains/linux-x64-qt6:dev` (`IMAGE_LIN64_QT6`) | |
+| `linux-x64-qt6` | `2026-11-30` | `multimc/toolchains/linux-x64-qt6:dev` (`IMAGE_LIN64_QT6`) | `sha256:599263300feeecdc37f5da647a7be5348bbe8c1d367bf1c024ca58b3dba40adc` |
 | `windows-win32` | `2026-10-30` | `multimc/toolchains/windows-win32:dev` (`IMAGE_WIN32`) | `sha256:f5712d15020fa1162344a8e076e6ba51e27914639237b5161031417aeb679378` |
 | `translations` | `2026-10-30` | `multimc/toolchains/translations:dev` (`IMAGE_TRANSLATIONS`) | `sha256:e8e6b13ae96b5e40d45293032b8b226ba28fd8ca959168743a6ed77c424ff251` |
 | `deployer` | `2026-11-15` | `multimc/toolchains/deployer:dev` (`IMAGE_DEPLOYER`) | `sha256:87515731192062c7902d4d38e498c40b24db8e01b607902483a4dabf9ee25779` |
